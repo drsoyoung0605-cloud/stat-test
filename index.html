@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.T.A.T. Lab | Trustworthy AI & Transformation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hero-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .roadmap-step:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .filter-btn.active { background-color: #1e40af; color: white; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+
+    <!-- NAVIGATION -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <span class="text-2xl font-bold text-blue-900">S.T.A.T. <span class="text-blue-500 text-lg">Lab</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                    <a href="#home" class="hover:text-blue-600">Home</a>
+                    <a href="#vision" class="hover:text-blue-600">Vision</a>
+                    <a href="#research" class="hover:text-blue-600">Research</a>
+                    <a href="#roadmap" class="hover:text-blue-600">Education</a>
+                    <a href="#publications" class="hover:text-blue-600">Publications</a>
+                    <a href="#team" class="hover:text-blue-600">Team</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="home" class="hero-gradient text-white py-24 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">Defining the Limits of Black-box AI</h1>
+            <p class="text-xl md:text-2xl mb-8 text-blue-100 italic">"Statistics for Trustworthy AI and Transformation"</p>
+            <div class="flex justify-center gap-4">
+                <a href="#research" class="bg-white text-blue-900 px-8 py-3 rounded-full font-bold hover:bg-blue-50 transition">Explore Research</a>
+                <a href="#team" class="border border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white/10 transition">Meet Our Faculty</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- VISION SECTION -->
+    <section id="vision" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-blue-900 text-sm font-bold tracking-widest uppercase mb-2">Our Vision</h2>
+                <h3 class="text-3xl font-bold mb-6">Developing 'Trustworthy AI Evaluators'</h3>
+                <p class="text-slate-600 mb-6 leading-relaxed">
+                    We go beyond simple AI usage. Our mission is to control the uncertainty of ultra-large AI models and build a safe ecosystem. We mathematically prove the reliability of AI through rigorous statistical methodologies.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3 text-slate-700">
+                        <i class="fa-solid fa-check-circle text-blue-500 mt-1"></i>
+                        <span><strong>Precision:</strong> Reducing errors in high-risk AI applications.</span>
+                    </li>
+                    <li class="flex items-start gap-3 text-slate-700">
+                        <i class="fa-solid fa-check-circle text-blue-500 mt-1"></i>
+                        <span><strong>Fairness:</strong> Auditing algorithms for social and structural bias.</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="bg-slate-100 p-8 rounded-2xl border border-slate-200 shadow-sm">
+                <h4 class="font-bold text-xl mb-4 text-blue-900 underline decoration-blue-300">3-Step Innovation Strategy</h4>
+                <div class="space-y-4">
+                    <div class="p-4 bg-white rounded-lg border-l-4 border-blue-600">
+                        <h5 class="font-bold text-blue-800">1. Education Innovation</h5>
+                        <p class="text-sm text-slate-600">3-Step AI-Stats Convergence Roadmap adoption.</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-lg border-l-4 border-blue-600">
+                        <h5 class="font-bold text-blue-800">2. Research Innovation</h5>
+                        <p class="text-sm text-slate-600">Leading Bayesian, Robust, and Experimental Design.</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-lg border-l-4 border-blue-600">
+                        <h5 class="font-bold text-blue-800">3. Industrial Innovation</h5>
+                        <p class="text-sm text-slate-600">Real-data Practicums & Global Evaluation Networks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESEARCH CARDS -->
+    <section id="research" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Core Research Pillars</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Pillar 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fa-solid fa-fingerprint"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Forensic Statistics</h3>
+                    <p class="text-slate-600 text-sm mb-4">Developed Score-Based Likelihood Ratios (SLR) for criminal evidence analysis (footprints, handwriting) using Siamese Networks.</p>
+                    <span class="text-blue-600 font-semibold text-xs uppercase tracking-tighter">Lead: Prof. So-young Park</span>
+                </div>
+                <!-- Pillar 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fa-solid fa-dna"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Precision Medicine</h3>
+                    <p class="text-slate-600 text-sm mb-4">Identifying cancer signatures through SUITOR algorithms and high-dimensional genomic data modeling.</p>
+                    <span class="text-blue-600 font-semibold text-xs uppercase tracking-tighter">Lead: Prof. Lee Dong-hyeok</span>
+                </div>
+                <!-- Pillar 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fa-solid fa-cloud-sun"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Climate & Safety</h3>
+                    <p class="text-slate-600 text-sm mb-4">Predicting extreme weather patterns and autonomous driving safety through functional data analysis.</p>
+                    <span class="text-blue-600 font-semibold text-xs uppercase tracking-tighter">Lead: Prof. Yang Ho-jin</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION ROADMAP SECTION -->
+    <section id="roadmap" class="py-20 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">AI-Statistics Convergence Roadmap</h2>
+                <p class="text-slate-600">Our systematic approach to training the next generation of AI experts.</p>
+            </div>
+            
+            <div class="relative">
+                <!-- Connecting Line -->
+                <div class="absolute top-1/2 left-0 w-full h-1 bg-blue-100 -translate-y-1/2 hidden md:block"></div>
+                
+                <div class="grid md:grid-cols-3 gap-8 relative">
+                    <!-- Step 1 -->
+                    <div class="roadmap-step bg-white p-6 rounded-xl border border-blue-200 shadow-lg text-center z-10">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">1</div>
+                        <h4 class="font-bold text-lg mb-2">Step 1: AI-Stats Core</h4>
+                        <p class="text-sm text-slate-500 italic mb-4">(Foundations & Computing)</p>
+                        <ul class="text-xs text-slate-600 space-y-2 text-left bg-slate-50 p-4 rounded-lg">
+                            <li>• Mathematical Statistics</li>
+                            <li>• Time Series Analysis</li>
+                            <li>• Data Computing</li>
+                        </ul>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="roadmap-step bg-white p-6 rounded-xl border border-blue-200 shadow-lg text-center z-10">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">2</div>
+                        <h4 class="font-bold text-lg mb-2">Step 2: AI Modeling</h4>
+                        <p class="text-sm text-slate-500 italic mb-4">(Modeling & Inference)</p>
+                        <ul class="text-xs text-slate-600 space-y-2 text-left bg-slate-50 p-4 rounded-lg">
+                            <li>• Causal Inference for ML</li>
+                            <li>• Bayesian Fairness</li>
+                            <li>• Statistical ML Theory</li>
+                        </ul>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="roadmap-step bg-white p-6 rounded-xl border border-blue-200 shadow-lg text-center z-10">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-2xl">3</div>
+                        <h4 class="font-bold text-lg mb-2">Step 3: Reliability Practicum</h4>
+                        <p class="text-sm text-slate-500 italic mb-4">(Reliability & Practicum)</p>
+                        <ul class="text-xs text-slate-600 space-y-2 text-left bg-slate-50 p-4 rounded-lg">
+                            <li>• AI Risk Audit Reports</li>
+                            <li>• Field Integrated Capstone</li>
+                            <li>• Real-industry Data Analysis</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PUBLICATIONS SECTION -->
+    <section id="publications" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">Selected Publications</h2>
+            
+            <!-- Filters -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="filter-btn active px-5 py-2 rounded-full border border-slate-700 hover:border-blue-400 transition" onclick="filterPubs('all', this)">All Years</button>
+                <button class="filter-btn px-5 py-2 rounded-full border border-slate-700 hover:border-blue-400 transition" onclick="filterPubs('2025', this)">2025</button>
+                <button class="filter-btn px-5 py-2 rounded-full border border-slate-700 hover:border-blue-400 transition" onclick="filterPubs('2024', this)">2024</button>
+                <button class="filter-btn px-5 py-2 rounded-full border border-slate-700 hover:border-blue-400 transition" onclick="filterPubs('2023', this)">2023</button>
+            </div>
+
+            <div id="pub-list" class="space-y-6">
+                <!-- Pub 1 -->
+                <div class="pub-item p-6 rounded-lg bg-slate-800 border-l-4 border-blue-500" data-year="2025">
+                    <p class="text-blue-400 font-mono text-sm mb-1">Science & Justice (2025)</p>
+                    <h4 class="text-lg font-bold mb-2">Evaluation of Forensic Evidence Using Siamese Networks and Bayesian SLRs.</h4>
+                    <p class="text-slate-400 text-sm">Park, S., Carriquiry, A., et al.</p>
+                </div>
+                <!-- Pub 2 -->
+                <div class="pub-item p-6 rounded-lg bg-slate-800 border-l-4 border-blue-500" data-year="2024">
+                    <p class="text-blue-400 font-mono text-sm mb-1">Statistical Analysis and Data Mining (2024)</p>
+                    <h4 class="text-lg font-bold mb-2">Uncertainty Quantification in Ultra-Large AI Models via Variational Inference.</h4>
+                    <p class="text-slate-400 text-sm">Kim, M., Lee, J., et al.</p>
+                </div>
+                <!-- Pub 3 -->
+                <div class="pub-item p-6 rounded-lg bg-slate-800 border-l-4 border-blue-500" data-year="2023">
+                    <p class="text-blue-400 font-mono text-sm mb-1">SAM (2023)</p>
+                    <h4 class="text-lg font-bold mb-2">Robust Estimation of Footprint Patterns under Imbalanced Data Conditions.</h4>
+                    <p class="text-slate-400 text-sm">Cho, Y., Park, S., et al.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section id="team" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16">Meet Our Faculty</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Member 1 -->
+                <div class="text-center">
+                    <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-4 border-2 border-blue-100 flex items-center justify-center text-slate-400 overflow-hidden">
+                        <i class="fa-solid fa-user text-5xl pt-4"></i>
+                    </div>
+                    <h4 class="font-bold text-lg">So-young Park</h4>
+                    <p class="text-sm text-blue-600">Team Lead / Forensics</p>
+                    <p class="text-xs text-slate-400 mt-2">ex-NIST, CSAFE Fellow</p>
+                </div>
+                <!-- Member 2 -->
+                <div class="text-center">
+                    <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-4 border-2 border-blue-100 flex items-center justify-center text-slate-400 overflow-hidden">
+                        <i class="fa-solid fa-user text-5xl pt-4"></i>
+                    </div>
+                    <h4 class="font-bold text-lg">Min-woo Kim</h4>
+                    <p class="text-sm text-blue-600">Bayesian Inference</p>
+                    <p class="text-xs text-slate-400 mt-2">High-Perf Computing</p>
+                </div>
+                <!-- Member 3 -->
+                <div class="text-center">
+                    <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-4 border-2 border-blue-100 flex items-center justify-center text-slate-400 overflow-hidden">
+                        <i class="fa-solid fa-user text-5xl pt-4"></i>
+                    </div>
+                    <h4 class="font-bold text-lg">Ho-jin Yang</h4>
+                    <p class="text-sm text-blue-600">Functional Data</p>
+                    <p class="text-xs text-slate-400 mt-2">Climate Modeling</p>
+                </div>
+                <!-- Member 4 -->
+                <div class="text-center">
+                    <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-4 border-2 border-blue-100 flex items-center justify-center text-slate-400 overflow-hidden">
+                        <i class="fa-solid fa-user text-5xl pt-4"></i>
+                    </div>
+                    <h4 class="font-bold text-lg">Jong-min Lee</h4>
+                    <p class="text-sm text-blue-600">Robust Statistics</p>
+                    <p class="text-xs text-slate-400 mt-2">Manifold Learning</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-50 border-t border-slate-200 py-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <span class="text-xl font-bold text-blue-900">S.T.A.T. Lab</span>
+                <p class="text-sm text-slate-500 mt-2">Pusan National University, Department of Statistics</p>
+            </div>
+            <div class="flex gap-6 text-slate-400 text-xl">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE SCRIPT -->
+    <script>
+        function filterPubs(year, element) {
+            // Update UI buttons
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            element.classList.add('active');
+
+            // Filter items
+            const items = document.querySelectorAll('.pub-item');
+            items.forEach(item => {
+                if (year === 'all' || item.getAttribute('data-year') === year) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
